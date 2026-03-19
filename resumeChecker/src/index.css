@@ -1,0 +1,26 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+        * { font-family: 'DM Sans', sans-serif; }
+        @keyframes float1 {
+          0%,100% { transform: translateY(0px) rotate(-3deg); }
+          50% { transform: translateY(-10px) rotate(-3deg); }
+        }
+        @keyframes float2 {
+          0%,100% { transform: translateY(0px) rotate(4deg); }
+          50% { transform: translateY(-14px) rotate(4deg); }
+        }
+        @keyframes float3 {
+          0%,100% { transform: translateY(0px) rotate(-1deg); }
+          50% { transform: translateY(-8px) rotate(-1deg); }
+        }
+        .card1 { animation: float1 4s ease-in-out infinite; }
+        .card2 { animation: float2 5s ease-in-out infinite 0.5s; }
+        .card3 { animation: float3 4.5s ease-in-out infinite 1s; }
+        @keyframes fadeUp {
+          from { opacity: 0; transform: translateY(24px); }
+          to   { opacity: 1; transform: translateY(0); }
+        }
+        .fade-up   { animation: fadeUp 0.7s ease both; }
+        .fade-up-2 { animation: fadeUp 0.7s ease 0.15s both; }
+        .fade-up-3 { animation: fadeUp 0.7s ease 0.3s both; }
